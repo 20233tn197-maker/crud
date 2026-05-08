@@ -1,0 +1,78 @@
+:root {
+  /* Mexico Contemporaneo / Minimalist Editorial Palette */
+  --bg: #F7F5F0; /* Crema cálido */
+  --text-main: #1C1C1A; /* Carbón oscuro */
+  --text-muted: #5A5A55;
+  --border-light: #E0DDD2;
+  --primary-color: #0F3B20; /* Verde profundo */
+  --primary-hover: #175B32;
+  --accent-color: #E2362A; /* Rojo energético */
+  --danger-color: #E2362A;
+  
+  --font-heading: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  
+  --transition: all 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  max-width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+button {
+  font-family: var(--font-heading);
+  cursor: pointer;
+  border: none;
+  border-radius: 0;
+  transition: var(--transition);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+input, select, textarea {
+  font-family: var(--font-body);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--border-light);
+  color: var(--text-main);
+  border-radius: 0;
+  outline: none;
+  transition: var(--transition);
+}
+
+input:focus, select:focus, textarea:focus {
+  border-bottom-color: var(--primary-color);
+}
+
+::selection {
+  background: var(--accent-color);
+  color: #fff;
+}
+
